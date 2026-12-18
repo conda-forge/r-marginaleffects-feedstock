@@ -3,7 +3,7 @@
 
 package:
   name: r-marginaleffects
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 950c3ca5398d22f2847cca8ec8c00b06c709b57d505eb249382d5addbaa350ff
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
